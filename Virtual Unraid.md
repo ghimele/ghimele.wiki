@@ -13,12 +13,18 @@
 - Unraid license for the virtual Unraid server (trial license will work)
 - A good editor like VSCode
 
-| **Warning** |
-| :---------- |
+> ## ⚠️ **Warning**
+>
+> Risk of data loss!
+>
+> Make backups - including your USB Flash drive.
+>
+> Follow these instructions exactly as directed.
+>
+> Unraid does not react kindly with two USB drives called Unraid on the same system. It can and will cause serious unprecedented issues.
+>
+> We have tested this procedure and confirmed it works for us.
+>
+> However, this is experimental and we are not responsible or liable for any damage that might occur.
 
-Risk of data loss!
-Make backups - including your USB Flash drive.
-Follow these instructions exactly as directed.
-Unraid does not react kindly with two USB drives called Unraid on the same system. It can and will cause serious unprecedented issues.
-We have tested this procedure and confirmed it works for us.
-However, this is experimental and we are not responsible or liable for any damage that might occur.
+
