@@ -11,6 +11,9 @@ The key-based authentication is more secure than password authentication. It is 
 
 [Remote Development Tips and Tricks](https://code.visualstudio.com/docs/remote/troubleshooting) covers troubleshooting tips and tricks for each of the Visual Studio Code Remote Development extensions.
 
+[SSH Key Authentication](https://www.youtube.com/watch?v=33dEcCKGBO4)
+This video cover how to create the ssh key in different OS
+
 # How to create a dedicated ssh key to be used in VS Code
 
 From Windows, run the following command in a local PowerShell:
@@ -35,3 +38,6 @@ In VS Code, run Remote-SSH: Open Configuration File... in the Command Palette (F
 
 
 Next time you connect to your connect trough ssh you don't need to enter the password.
+
+# Remotely Managing pfsense via SSH Tunneling
+[This Video](https://www.youtube.com/watch?v=MVoe3mX_UZQ) explains how to configure pfsense to use the ssh key
