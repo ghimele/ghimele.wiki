@@ -3,11 +3,10 @@ The key-based authentication is more secure than password authentication. It is 
 
 # Guides to ssh
 
-[SSH Key Authentication](https://www.howtouselinux.com/post/ssh-key-authentication) is comprehensive guide that describes what is SSH and how to use it.
+[SSH Key Authentication](https://www.howtouselinux.com/post/ssh-key-authentication) is a comprehensive guide that describes what is SSH and how to use it.
 
 
-[VSCode remote ssh](https://code.visualstudio.com/docs/remote/ssh) is guide how to use SSH in Visual Studio Code
-
+[VSCode remote ssh](https://code.visualstudio.com/docs/remote/ssh) is a guide how to use SSH in Visual Studio Code
 
 [Remote Development Tips and Tricks](https://code.visualstudio.com/docs/remote/troubleshooting) covers troubleshooting tips and tricks for each of the Visual Studio Code Remote Development extensions.
 
