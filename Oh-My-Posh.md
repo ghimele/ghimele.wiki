@@ -11,7 +11,7 @@ Check the [Oh My Posh website https://ohmyposh.dev/](https://ohmyposh.dev/) for 
 ## Install the latest version of the software
 Install the latest version for your system by running the following command:
 
-    curl -s https://ohmyposh.dev/install.sh | bash -s
+    curl -s https://ohmyposh.dev/install.sh | sudo bash -s
 
 Change the permission to oh-my-posh folder
 
